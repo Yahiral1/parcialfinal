@@ -1,0 +1,155 @@
+/* Estilos propios de la reconstrucción Entel 2019. Los estilos originales adicionales permanecen en assets/. */
+
+.fb_iframe_widget {max-width: none;} .fb_iframe_widget_lift  {max-width: none;}
+ @media print { .css_buttons0,.css_buttons1,.css_fb_like,.css_fb_share,.css_fb_send,css_fb_photo,.css_twitter,.css_google,.css_google_share,.css_linkedin,.css_pinterest,.css_fb_comments,.css_fb_comments_count { display:none }}
+#rt-logo {background: url(/web/20190924021850im_/https://www.entel.bo:443/inicio3.0/images/header/logo-80.png) 50% 0 no-repeat !important;}
+#rt-logo {width: 106px;height: 80px;}
+
+  
+
+/* BOTONES LATERALES: estilo de la captura original de Entel */
+.rt-social-buttons {
+  position: fixed !important;
+  right: 5px !important;
+  top: 42% !important;
+  width: 78px !important;
+  box-sizing: border-box !important;
+  padding: 10px 7px !important;
+  background: #fff !important;
+  border-radius: 9px 0 0 9px !important;
+  box-shadow: 0 3px 7px rgba(0,0,0,.16) !important;
+  z-index: 9999 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 13px !important;
+}
+.rt-social-buttons .social-button {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 30px !important;
+  height: 30px !important;
+  margin: 0 auto !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  text-decoration: none !important;
+}
+.rt-social-buttons .rt-social-text {
+  display: block !important;
+  margin: -8px 0 0 !important;
+  line-height: 1.2 !important;
+  font-size: 12px !important;
+  color: #888 !important;
+  text-align: center !important;
+}
+.rt-social-buttons .icon-random {
+  font-size: 0 !important;
+}
+.rt-social-buttons .icon-random:before {
+  content: "⤨";
+  font-family: Arial, sans-serif !important;
+  font-size: 27px !important;
+  color: #555 !important;
+}
+.rt-social-buttons .icon-facebook {
+  font-size: 0 !important;
+}
+.rt-social-buttons .icon-facebook:before {
+  content: "f";
+  font-family: Arial, sans-serif !important;
+  font-size: 27px !important;
+  font-weight: bold !important;
+  color: #1685c5 !important;
+}
+.rt-social-buttons .icon-twitter {
+  display: inline-block !important;
+  width: 24px !important;
+  height: 24px !important;
+  font-size: 0 !important;
+  background: url("assets/twitter-bird.svg") center / contain no-repeat !important;
+}
+.rt-social-buttons .clear { display:none !important; }
+
+/* Ordenamiento de tarjetas: conservar aspecto de botones y permitir selección */
+.sprocket-mosaic-order li {
+  cursor: pointer !important;
+  user-select: none !important;
+}
+.sprocket-mosaic-order li.active {
+  cursor: default !important;
+}
+
+/* Flechas y puntos del carrusel: una sola lista de puntos, generada por FlexSlider */
+.flexslider { position: relative !important; }
+.flexslider .flex-direction-nav {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  pointer-events: none !important;
+}
+.flexslider .flex-direction-nav li { display: block !important; }
+.flexslider .flex-direction-nav li a {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 38px !important;
+  height: 48px !important;
+  margin: -24px 0 0 !important;
+  top: 50% !important;
+  position: absolute !important;
+  z-index: 20 !important;
+  background: rgba(255,255,255,.72) !important;
+  border: 1px solid rgba(0,90,140,.22) !important;
+  border-radius: 4px !important;
+  color: #087eae !important;
+  text-indent: -9999px !important;
+  font-size: 0 !important;
+  pointer-events: auto !important;
+  opacity: .9 !important;
+}
+.flexslider .flex-direction-nav li a.prev { left: 5px !important; right: auto !important; }
+.flexslider .flex-direction-nav li a.next { right: 5px !important; left: auto !important; }
+.flexslider .flex-direction-nav li a.prev:before {
+  content: "‹"; font-size: 38px !important; line-height: 38px !important;
+  text-indent: 0 !important; position: absolute;
+}
+.flexslider .flex-direction-nav li a.next:before {
+  content: "›"; font-size: 38px !important; line-height: 38px !important;
+  text-indent: 0 !important; position: absolute;
+}
+.flexslider .flex-control-nav {
+  display: flex !important;
+  justify-content: center !important;
+  gap: 7px !important;
+  position: absolute !important;
+  bottom: -27px !important;
+  left: 0 !important;
+  width: 100% !important;
+}
+.flexslider .flex-control-nav li { display: block !important; margin: 0 !important; }
+.flexslider .flex-control-nav li a {
+  display: block !important;
+  width: 11px !important;
+  height: 11px !important;
+  border-radius: 50% !important;
+  border: 1px solid #9aa7ad !important;
+  background: #fff !important;
+  text-indent: -9999px !important;
+  cursor: pointer !important;
+}
+.flexslider .flex-control-nav li a.active {
+  background: #555 !important;
+  border-color: #555 !important;
+}
+
+/* Menús desplegables para navegación táctil */
+@media (max-width: 900px) {
+  #entel-nav-restored li.entel-open > .dropdown { display:block !important; visibility:visible !important; opacity:1 !important; position:static !important; width:100% !important; }
+  #entel-nav-restored li.entel-open > .dropdown .dropdown { position:static !important; width:100% !important; }
+  #entel-nav-restored .entel-main-menu > li { cursor:pointer; }
+}
